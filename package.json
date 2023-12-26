@@ -1,0 +1,17 @@
+{
+  "name": "code-composer",
+  "version": "1.0.0",
+  "description": "A JavaScript library for generating customizable code templates",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+  },
+  "devDependencies": {
+    "eslint": "^8.23.0"
+  }
+}
