@@ -1,12 +1,21 @@
-// Template management module
 class Template {
-  constructor(name) {
-    this.name = name;
-  }
-  
-  generate() {
-    // TO DO: implement template generation logic
-  }
+    constructor(options) {
+        this.options = options;
+    }
+
+    customize(template) {
+        let customizedTemplate = template;
+
+        if (this.options.language) {
+            customizedTemplate = customizedTemplate.replace(/{{ language }}/, this.options.language);
+        }
+
+        if (this.options.framework) {
+            customizedTemplate = customizedTemplate.replace(/{{ framework }}/, this.options.framework);
+        }
+
+        return customizedTemplate;
+    }
 }
 
 module.exports = Template;

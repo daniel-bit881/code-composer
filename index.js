@@ -1,7 +1,6 @@
-// Entry point of the application
-const { Command } = require('commander');
+const Template = require('./src/template');
+const Options = require('./src/options');
 
-const program = new Command();
-program.version('1.0.0');
-program.option('--help');
-program.parse(process.argv);
+const template = new Template(new Options('javascript', 'react'));
+const customizedTemplate = template.customize('{{ language }} {{ framework }}');
+console.log(customizedTemplate);
