@@ -1,8 +1,8 @@
-class Options {
-    constructor(language, framework) {
-        this.language = language;
-        this.framework = framework;
-    }
-}
+const defaultOptions = {
+    templatePath: 'templates',
+    encoding: 'utf8',
+    // Add Windows-specific configuration
+    windowsLineEnding: '\r\n'
+};
 
-module.exports = Options;
+module.exports = defaultOptions;
